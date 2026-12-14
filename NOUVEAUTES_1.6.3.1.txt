@@ -1,0 +1,12 @@
+LE CROC PIXEL - version 1.6.3.1
+
+Correction du Tri assisté (« tout est vert »)
+- Vue par défaut : « Tout (vert + orange) ». Sélectionnées (vert), rejetées (orange)
+  et non retenues (gris) sont sur la même page : vous cochez ce que vous voulez supprimer.
+- Seuils AUTOMATIQUES adaptés à votre collection : par défaut les 50 % meilleures
+  photos sont vertes, les 15 % pires sont orange. Deux curseurs permettent de régler
+  ces pourcentages. Déplacer un curseur de seuil à la main désactive l'automatique.
+- Préréglages Prudent / Équilibré / Strict = on garde 70 % / 50 % / 30 %.
+- Fenêtre Tri assisté défilante (molette) pour tout voir sur petit écran.
+- Clic droit sur une photo : forcer vert / orange. Rien n'est supprimé sans validation
+  (tout va dans la Corbeille Windows).
